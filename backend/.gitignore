@@ -1,12 +1,17 @@
-@"
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/__pycache__/
+
+# Build output
+dist/
+frontend/dist/
+
+# Environment variables
 .env
 .env.*
 !.env.example
+
+# Python cache
 __pycache__/
-*.py[cod]
-.venv/
-venv/
-node_modules/
-dist/
-.git-backup/
-"@ | Set-Content .gitignore
+*.pyc

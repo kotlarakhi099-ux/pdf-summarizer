@@ -1,0 +1,10 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/kotlarakhi099-ux/pdf-summarizer.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
