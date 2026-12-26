@@ -17,17 +17,11 @@ app = FastAPI(title="Document Summarizer API", version="1.0.0")
 
 app.add_middleware(
     CORSMiddleware,
-   app.add_middleware(
-    CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
         "https://YOUR-FRONTEND-URL.vercel.app"
     ],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
