@@ -1,5 +1,5 @@
 import { useState } from "react";
-const API = "https://document-summarizer-backend-swart.vercel.app";
+const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
 export default function App() {
   const [file, setFile] = useState(null);
   const [documentText, setDocumentText] = useState("");
